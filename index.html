@@ -1,42 +1,392 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Nicco Hill | AI Engineer &amp; Cybersecurity</title>
-<meta name="description" content="Nicco Hill, CS &amp; Cybersecurity senior at Hampton University. AI engineering, systems engineering and cybersecurity.">
-<style>
-:root{--bg:#0d1117;--card:#161b22;--line:#30363d;--fg:#e6edf3;--mute:#9da7b3;--acc:#58a6ff}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
-main{max-width:860px;margin:0 auto;padding:56px 22px}
-h1{font-size:2.3rem;margin:0}h2{margin:42px 0 14px;font-size:1.2rem;border-bottom:1px solid var(--line);padding-bottom:8px}
-.tag{color:var(--acc);font-size:1.15rem;margin:6px 0 14px}.mute{color:var(--mute)}
-a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
-.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
-.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px}
-.card h3{margin:0 0 6px}.chips span{display:inline-block;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:3px 12px;margin:0 6px 8px 0;font-size:.9rem}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nicco Hill | AI Engineer &amp; Cybersecurity</title>
+  <meta name="description" content="Nicco Hill is a Computer Science and Cybersecurity senior at Hampton University and a Full-Stack AI Engineer. I build AI systems with a security-first mindset and I'm seeking 2027 new-grad roles.">
+  <link rel="canonical" href="https://nhill5.github.io/">
+  <meta name="theme-color" content="#090a0d">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://nhill5.github.io/">
+  <meta property="og:title" content="Nicco Hill | AI Engineer &amp; Cybersecurity">
+  <meta property="og:description" content="CS &amp; Cybersecurity senior at Hampton University. I build AI systems with a security-first mindset and I'm seeking 2027 new-grad roles.">
+  <meta property="og:image" content="https://nhill5.github.io/assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="627">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Nicco Hill | AI Engineer &amp; Cybersecurity">
+  <meta name="twitter:description" content="CS &amp; Cybersecurity senior at Hampton University. I build AI systems with a security-first mindset and I'm seeking 2027 new-grad roles.">
+  <meta name="twitter:image" content="https://nhill5.github.io/assets/og.png">
+  <link rel="icon" href="assets/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="assets/favicon-512.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=Outfit:wght@400;500;600;700&amp;family=Source+Sans+3:ital,wght@0,400;0,500;0,600;1,400&amp;display=swap">
+  <link rel="stylesheet" href="styles.css">
 </head>
-<body><main>
-<h1>Nicco Hill</h1>
-<p class="tag">AI Engineer &amp; Cybersecurity</p>
-<p>CS &amp; Cybersecurity senior at Hampton University (B.A., May 2027, 3.84 GPA). I build AI systems with a security-first mindset and I'm looking for new-grad roles and internships in AI engineering, systems engineering and cybersecurity.</p>
-<p><a href="https://www.linkedin.com/in/nicco-hill-15445a2b3">LinkedIn</a> · <a href="https://github.com/Nhill5">GitHub</a></p>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
 
-<h2>About</h2>
-<p>I'm a Full-Stack AI Engineer at Disruption Now, building a multi-scenario AI simulator. This past summer I was a Systems/Software Engineer Intern on Maximus's CX AI Solutions team, where I built an AI performance-testing platform that simulates up to 1,000 concurrent callers. I'm preparing for CompTIA Security+ and the Claude Certified Architect (Foundations) certification, and I serve as president of Upsilon Pi Epsilon and Brother 2 Brother at Hampton.</p>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true">N</span>
+        Nicco Hill
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Open menu">
+        <span class="nav-toggle-lines" aria-hidden="true"></span>
+      </button>
+      <nav id="nav-menu" class="nav" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+        <a class="btn btn-primary" href="assets/Nicco_Hill_Resume.pdf" target="_blank" rel="noopener noreferrer">Résumé</a>
+      </nav>
+    </div>
+  </header>
 
-<h2>Featured projects</h2>
-<div class="grid">
-<div class="card"><h3><a href="https://github.com/Nhill5/ask-nicco-ai">ask-nicco-ai</a></h3><p class="mute">An AI recruiter assistant that answers questions about my background by text or voice, using only facts I approve. Red-teamed with about 57 LLM attacks and 45 HTTP probes. Leak filter, HMAC-signed answers, rate limiting and a strict CSP. <a href="https://ask-nicco.netlify.app">Live demo</a></p></div>
-<div class="card"><h3><a href="https://github.com/Nhill5/lifemap">lifemap</a></h3><p class="mute">A dark-mode productivity PWA on React, TypeScript and Supabase, with Row Level Security on every table, a cross-user access (BOLA) test suite, Fitbit sync and web push.</p></div>
-</div>
+  <main id="main">
+    <div class="wrap">
+      <section class="hero" id="top" aria-label="Introduction">
+        <div>
+          <p class="eyebrow">Seeking 2027 new-grad roles</p>
+          <h1>Nicco Hill</h1>
+          <p class="role">AI Engineer &amp; Cybersecurity</p>
+          <p class="pitch">I build AI systems with a security-first mindset, and I’m looking for new-grad roles and internships in AI engineering, systems engineering, and cybersecurity.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="assets/Nicco_Hill_Resume.pdf" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M8 13h8M8 17h8M8 9h2"/></svg>
+              Résumé
+            </a>
+            <a class="btn btn-ghost" href="https://github.com/Nhill5" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.58 2 12.26c0 4.5 2.87 8.32 6.84 9.67.5.1.68-.22.68-.48 0-.24-.01-.87-.01-1.7-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.62.07-.62 1 .07 1.53 1.06 1.53 1.06.9 1.57 2.36 1.12 2.94.86.09-.66.35-1.12.63-1.37-2.22-.26-4.56-1.14-4.56-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.7 0 0 .84-.27 2.75 1.05A9.3 9.3 0 0 1 12 6.84c.85 0 1.7.12 2.5.34 1.9-1.32 2.74-1.05 2.74-1.05.55 1.4.2 2.44.1 2.7.65.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.8-4.58 5.06.36.32.68.95.68 1.92 0 1.38-.01 2.49-.01 2.83 0 .26.18.59.69.48A10.04 10.04 0 0 0 22 12.26C22 6.58 17.52 2 12 2z"/></svg>
+              GitHub
+            </a>
+            <a class="btn btn-ghost" href="https://www.linkedin.com/in/nicco-hill" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22 0H2C.9 0 0 .9 0 2v20c0 1.1.9 2 2 2h20c1.1 0 2-.9 2-2V2c0-1.1-.9-2-2-2z"/></svg>
+              LinkedIn
+            </a>
+            <a class="btn btn-ghost" href="mailto:niccosphill@gmail.com">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16v12H4z"/><path d="m4 7 8 6 8-6"/></svg>
+              Email
+            </a>
+          </div>
+        </div>
+        <div class="hero-photo">
+          <img src="assets/headshot.jpg" width="400" height="400" alt="Headshot of Nicco Hill in a navy blazer, smiling.">
+        </div>
+      </section>
 
-<h2>Skills</h2>
-<div class="chips">
-<span>Python</span><span>JavaScript</span><span>TypeScript</span><span>React</span><span>Supabase / Postgres</span><span>AWS Bedrock AgentCore</span><span>Amazon Connect</span><span>Pipecat</span><span>ElevenLabs</span><span>LLM apps &amp; prompt-injection defense</span><span>Ghidra</span><span>radare2</span><span>Kali Linux</span>
-</div>
+      <section class="section" id="about">
+        <div class="section-head"><h2>About</h2></div>
+        <div class="prose">
+          <p>I’m a Computer Science and Cybersecurity senior at Hampton University. I build AI systems, and I pay close attention to how they hold up under load and under attack.</p>
+          <p>At Disruption Now, I’m a Full-Stack AI Engineer building a multi-scenario AI simulator. Before that, I was a Systems/Software Engineer Intern on Maximus’s CX AI Solutions team in McLean, Virginia, where I built an AI performance-testing platform that simulates up to 1,000 concurrent callers.</p>
+          <p>At Hampton, I’m president of Upsilon Pi Epsilon, the computing honor society, and of Brother 2 Brother. I’m studying for CompTIA Security+ and working toward the Claude Certified Architect – Foundations certification.</p>
+        </div>
+      </section>
 
-<h2>Contact</h2>
-<p>Best reached on <a href="https://www.linkedin.com/in/nicco-hill-15445a2b3">LinkedIn</a>. Code is on <a href="https://github.com/Nhill5">GitHub</a>.</p>
-</main></body></html>
+      <section class="section" id="experience">
+        <div class="section-head"><h2>Experience</h2></div>
+        <ol class="timeline">
+          <li class="job">
+            <div class="job-top">
+              <h3>Full-Stack AI Engineer, <span class="company">Disruption Now</span></h3>
+              <p class="meta">Aug 2026 – Present</p>
+            </div>
+            <p class="one-liner">Building a multi-scenario AI simulator.</p>
+          </li>
+          <li class="job">
+            <div class="job-top">
+              <h3>Systems/Software Engineer Intern, <span class="company">Maximus</span></h3>
+              <p class="meta">May 2026 – Oct 2026</p>
+            </div>
+            <p class="place">CX AI Solutions · McLean, VA</p>
+            <ul>
+              <li>Built an AI platform simulating up to 1,000 concurrent callers against a federal contact center at peak load.</li>
+              <li>Engineered a voice-AI pipeline (Bedrock AgentCore, Pipecat, ElevenLabs) to generate realistic synthetic callers.</li>
+              <li>Deployed on AWS with Amazon Connect and captured metrics in Python.</li>
+            </ul>
+          </li>
+          <li class="job">
+            <div class="job-top">
+              <h3>Information Technology Intern, <span class="company">LiUNA</span></h3>
+              <p class="meta">May 2025 – Aug 2025</p>
+            </div>
+            <p class="place">Laborers’ International Union of North America · Washington, D.C.</p>
+            <ul>
+              <li>Managed access, user permissions, updates, and security controls for a 250+ staff organization.</li>
+              <li>Streamlined support workflows across 5+ departments by documenting recurring fixes.</li>
+              <li>Diagnosed and resolved hardware, software, and network issues, restoring staff access to productivity tools.</li>
+            </ul>
+          </li>
+          <li class="job">
+            <div class="job-top">
+              <h3>Tech Fellow, <span class="company">CodePath</span></h3>
+              <p class="meta">Aug 2024 – Dec 2024</p>
+            </div>
+            <p class="place">Hampton, VA</p>
+            <ul>
+              <li>Mentored students in Java through small-group sessions, turning complex concepts into clear, practical guidance.</li>
+              <li>Supported instructor-led labs, reinforcing core Java concepts and debugging errors in real time.</li>
+              <li>Coached students on debugging and coding best practices.</li>
+            </ul>
+          </li>
+        </ol>
+      </section>
+
+      <section class="section" id="projects">
+        <div class="section-head"><h2>Projects</h2></div>
+        <div class="projects">
+          <article class="project project--featured">
+            <a class="project-media" href="https://ask-nicco.netlify.app" target="_blank" rel="noopener noreferrer">
+              <img src="assets/ask-nicco.png" width="1200" height="700" alt="Ask Nicco AI homepage, with a chat window inviting questions about Nicco’s background.">
+            </a>
+            <div class="project-body">
+              <h3><a href="https://github.com/Nhill5/ask-nicco-ai" target="_blank" rel="noopener noreferrer">Ask Nicco AI</a></h3>
+              <p>An AI recruiter assistant that answers text or voice questions about my background from approved facts only. I red-teamed it with about 57 LLM attacks and 45 HTTP probes, then added a leak filter, HMAC-signed answers, rate limiting, and a content security policy. It’s deployed on Netlify Functions with Groq and a Gemini fallback inside a 9-second budget, at $0/month.</p>
+              <ul class="tags">
+                <li>LLM apps</li>
+                <li>Prompt-injection defense</li>
+                <li>Groq</li>
+                <li>Gemini</li>
+                <li>Netlify</li>
+              </ul>
+              <p class="project-links">
+                <a href="https://github.com/Nhill5/ask-nicco-ai" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="https://ask-nicco.netlify.app" target="_blank" rel="noopener noreferrer">Live demo</a>
+              </p>
+            </div>
+          </article>
+
+          <article class="project">
+            <a class="project-media" href="https://github.com/Nhill5/civil-war-malware-analysis" target="_blank" rel="noopener noreferrer">
+              <img src="assets/malware-analysis.png" width="1200" height="700" alt="Branded summary card for the Civil War.282 malware analysis, showing findings and an isolated two-VM lab.">
+            </a>
+            <div class="project-body">
+              <h3><a href="https://github.com/Nhill5/civil-war-malware-analysis" target="_blank" rel="noopener noreferrer">Malware Analysis</a></h3>
+              <p>Static and dynamic analysis of Civil_War.282, a 288-byte DOS COM virus (41/62 on VirusTotal), in a two-VM isolated Kali lab. I identified an appending COM infector with a DH reinfection marker and IOCs (JMP+DH header, 282-byte growth), and found no network, persistence, or payload code. The repository holds notes and findings only — no malware sample.</p>
+              <ul class="tags">
+                <li>Malware analysis</li>
+                <li>Kali Linux</li>
+                <li>DOSBox-X</li>
+                <li>IOCs</li>
+              </ul>
+              <p class="project-links">
+                <a href="https://github.com/Nhill5/civil-war-malware-analysis" target="_blank" rel="noopener noreferrer">GitHub</a>
+              </p>
+            </div>
+          </article>
+
+          <article class="project">
+            <a class="project-media" href="https://github.com/Nhill5/kali-metasploitable-pentest-lab" target="_blank" rel="noopener noreferrer">
+              <img src="assets/pentest-lab.png" width="1200" height="700" alt="Branded card for a Kali and Metasploitable penetration-testing lab, with stylized Nmap results and prioritized fixes.">
+            </a>
+            <div class="project-body">
+              <h3><a href="https://github.com/Nhill5/kali-metasploitable-pentest-lab" target="_blank" rel="noopener noreferrer">Network Recon &amp; Pen-Testing Lab</a></h3>
+              <p>An isolated Kali and Metasploitable lab covering the chain from reconnaissance to remediation. I used Nmap for host and service discovery, gained a remote shell from a vsftpd 2.3.4 backdoor with Metasploit, then used Wireshark, John the Ripper, and Burp Suite to review packet captures, a weak hash, and unencrypted logins. Findings are ranked by attacker payoff, with what I’d fix first.</p>
+              <ul class="tags">
+                <li>Nmap</li>
+                <li>Metasploit</li>
+                <li>Wireshark</li>
+                <li>Burp Suite</li>
+                <li>John the Ripper</li>
+              </ul>
+              <p class="project-links">
+                <a href="https://github.com/Nhill5/kali-metasploitable-pentest-lab" target="_blank" rel="noopener noreferrer">GitHub</a>
+              </p>
+            </div>
+          </article>
+
+          <article class="project">
+            <a class="project-media" href="https://github.com/Nhill5/packet-tracer-network-labs" target="_blank" rel="noopener noreferrer">
+              <img src="assets/packet-tracer.png" width="1200" height="700" alt="Branded network diagram of Packet Tracer labs: three routed department LANs and a WPA2 smart-home IoT network.">
+            </a>
+            <div class="project-body">
+              <h3><a href="https://github.com/Nhill5/packet-tracer-network-labs" target="_blank" rel="noopener noreferrer">Packet Tracer Network Labs</a></h3>
+              <p>Cisco Packet Tracer labs for multi-LAN routing with static routes, and a WPA2 smart-home IoT network with automation and failure tests. I verified routes with routing tables, traceroute, and packet-level traces, and I tested failure cases such as a wrong Wi-Fi password and a powered-off gateway.</p>
+              <ul class="tags">
+                <li>Cisco Packet Tracer</li>
+                <li>Static routing</li>
+                <li>DHCP</li>
+                <li>WPA2</li>
+                <li>IoT</li>
+              </ul>
+              <p class="project-links">
+                <a href="https://github.com/Nhill5/packet-tracer-network-labs" target="_blank" rel="noopener noreferrer">GitHub</a>
+              </p>
+            </div>
+          </article>
+
+          <article class="project">
+            <a class="project-media" href="https://lifemap-silk.vercel.app" target="_blank" rel="noopener noreferrer">
+              <img src="assets/lifemap.png" width="1200" height="700" alt="Life Map sign-in page, a dark-mode productivity app with the tagline “A mirror, not a map.”">
+            </a>
+            <div class="project-body">
+              <h3><a href="https://github.com/Nhill5/lifemap" target="_blank" rel="noopener noreferrer">Life Map</a></h3>
+              <p>A dark-mode productivity PWA in React, TypeScript, and Supabase for goals, daily planning, and Fitbit sync. I enforced Row Level Security on every table and wrote a BOLA test that blocks cross-user reads through the API. Secrets stay in Supabase Edge Functions, not the client, and the app is deployed as a PWA on Vercel.</p>
+              <ul class="tags">
+                <li>React</li>
+                <li>TypeScript</li>
+                <li>Supabase</li>
+                <li>PWA</li>
+                <li>Vercel</li>
+              </ul>
+              <p class="project-links">
+                <a href="https://github.com/Nhill5/lifemap" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="https://lifemap-silk.vercel.app" target="_blank" rel="noopener noreferrer">Live demo</a>
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="skills">
+        <div class="section-head"><h2>Skills</h2></div>
+        <div class="skill-groups">
+          <div class="skill-group">
+            <h3>AI / LLM</h3>
+            <ul>
+              <li>Amazon Bedrock AgentCore</li>
+              <li>Pipecat</li>
+              <li>ElevenLabs</li>
+              <li>Groq</li>
+              <li>Gemini</li>
+              <li>Voice AI</li>
+              <li>Prompt-injection defense</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Security</h3>
+            <ul>
+              <li>Malware analysis</li>
+              <li>Reverse engineering</li>
+              <li>Threat analysis &amp; IOCs</li>
+              <li>Penetration testing</li>
+              <li>Access management</li>
+              <li>Kali Linux</li>
+              <li>Nmap, Metasploit, Wireshark</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Cloud / Infra</h3>
+            <ul>
+              <li>AWS</li>
+              <li>Amazon Connect</li>
+              <li>Netlify</li>
+              <li>Vercel</li>
+              <li>Supabase</li>
+              <li>Postgres</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Languages</h3>
+            <ul>
+              <li>Python</li>
+              <li>Java</li>
+              <li>TypeScript</li>
+              <li>JavaScript</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Web</h3>
+            <ul>
+              <li>React</li>
+              <li>Vite</li>
+              <li>Tailwind CSS</li>
+              <li>PWA</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="background">
+        <div class="section-head"><h2>Education &amp; leadership</h2></div>
+        <div class="meta-grid">
+          <article class="meta-card">
+            <h3>Education</h3>
+            <div class="item">
+              <p class="item-title">Hampton University</p>
+              <p class="item-sub">B.A. Computer Science &amp; Cybersecurity</p>
+              <p class="item-meta">Aug 2023 – May 2027 · GPA 3.84</p>
+            </div>
+          </article>
+          <article class="meta-card">
+            <h3>Leadership</h3>
+            <div class="item">
+              <p class="item-title">President, Upsilon Pi Epsilon</p>
+              <p class="item-sub">International computing honor society chapter at Hampton University. I lead the chapter, organize programming, and recognize peers.</p>
+              <p class="item-meta">Aug 2026 – Present</p>
+            </div>
+            <div class="item">
+              <p class="item-title">President, Brother 2 Brother</p>
+              <p class="item-sub">I lead executive board meetings, mentor members, and coordinate food drives and youth mentorship.</p>
+              <p class="item-meta">Aug 2025 – Present</p>
+            </div>
+          </article>
+          <article class="meta-card">
+            <h3>Certifications</h3>
+            <ul class="cert-list">
+              <li>
+                <span>CompTIA Security+</span>
+                <span class="badge">In progress</span>
+              </li>
+              <li>
+                <span>Claude Certified Architect – Foundations</span>
+                <span class="badge">In progress</span>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="wrap footer-inner">
+      <nav class="footer-links" aria-label="Footer">
+        <a href="assets/Nicco_Hill_Resume.pdf" target="_blank" rel="noopener noreferrer">Résumé</a>
+        <a href="https://github.com/Nhill5" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/nicco-hill" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="mailto:niccosphill@gmail.com">niccosphill@gmail.com</a>
+      </nav>
+      <p class="copyright">© 2026 Nicco Hill</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var header = document.querySelector(".site-header");
+      var toggle = document.querySelector(".nav-toggle");
+      var menu = document.getElementById("nav-menu");
+
+      function onScroll() {
+        header.classList.toggle("is-scrolled", window.scrollY > 8);
+      }
+      onScroll();
+      window.addEventListener("scroll", onScroll, { passive: true });
+
+      function setOpen(open) {
+        toggle.setAttribute("aria-expanded", open ? "true" : "false");
+        toggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+        menu.classList.toggle("is-open", open);
+        document.body.classList.toggle("nav-open", open);
+      }
+      toggle.addEventListener("click", function () {
+        setOpen(toggle.getAttribute("aria-expanded") !== "true");
+      });
+      menu.querySelectorAll("a").forEach(function (link) {
+        link.addEventListener("click", function () { setOpen(false); });
+      });
+      document.addEventListener("keydown", function (e) {
+        if (e.key === "Escape") setOpen(false);
+      });
+    })();
+  </script>
+</body>
+</html>
